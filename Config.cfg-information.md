@@ -24,6 +24,7 @@
 * g_smm_url_list= URL to your google sheet public access
 * g_smm_url_list_streamer= URL of a list of yours, maybe https://supermariomakerbookmark.nintendo.net/profile/my_name
 * g_smm_url_list_completed= URL to your completed google sheet public access  
+
 The following is for use with google sheets.
 * g_forms_use=
 * g_forms_url=
