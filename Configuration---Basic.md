@@ -7,7 +7,7 @@ Now go to the website https://twitchapps.com/tmi/ while logged into your bot acc
 Copy the entire code and go to your data/config.cfg file, near the top should be a g_bot_auth=. Paste the entire thing after the equals.  
 Set the bot_name= to the name of your bot. `McSubmitBot`  
 Set the bot_chan= to the name of your channel. `#fireblade212`  
-![example1](http://puu.sh/mgWYM/1e26c1b473.png) and Save!  
+![example1](http://puu.sh/mgWYM/1e26c1b473.png) **...then Save!**  
 Now go to your data/channels.txt, and set the first line to the name of your channel, should like like this.  
 ![example2](http://puu.sh/mgX8M/59f8ecd10f.png) and Save!  
 Now add your name in data/moderators.txt file, Like so ![example3](http://puu.sh/mgXbY/0d86d40c0b.png)  
